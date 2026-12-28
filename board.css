@@ -11,12 +11,12 @@
 .post-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 .post-grid.board-grid{grid-template-columns:repeat(3,1fr)}
 .post-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;color:inherit;transition:box-shadow .15s,transform .15s}
-a.post-card:hover{box-shadow:0 14px 30px #17223b14;transform:translateY(-2px)}
+a.post-card:hover{box-shadow:0 14px 30px #134b3f14;transform:translateY(-2px)}
 .post-card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;display:block;background:var(--light)}
 .post-card-body{padding:18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
 .post-card-body h3{font-size:17px;line-height:1.4;letter-spacing:-.3px;margin:0}
 .post-card-body p{font-size:13px;color:var(--muted);margin:0;line-height:1.6}
-.post-card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;font-size:12px;color:#9aa6bb}
+.post-card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;font-size:12px;color:#9abbb2}
 .post-card-cat{color:var(--blue);font-weight:700}
 .post-card[hidden]{display:none}
 
@@ -81,4 +81,4 @@ a.post-card:hover{box-shadow:0 14px 30px #17223b14;transform:translateY(-2px)}
 }
 
 /* 상단 메뉴: 글 페이지에서 「게시판」을 현재 구역으로 표시 (목록은 styles.css 의 aria-current=page 규칙) */
-.nav a[aria-current=true]{color:#2b55ed;font-weight:800}
+.nav a[aria-current=true]{color:#12705a;font-weight:800}

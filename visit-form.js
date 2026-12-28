@@ -665,10 +665,10 @@
       var W = 1080, MIN_H = 1560, PAD = 24, CARD_W = W - PAD * 2, IN = 56;
       var LX = PAD + IN, TEXT_W = CARD_W - IN * 2, LABEL_W = 236, VAL_X = LX + LABEL_W, VAL_W = TEXT_W - LABEL_W;
       var HEADER_H = 196, LH = 40, RPAD = 13;
-      var INK = '#17223b', MUTED = '#627089', LINE = '#e6ebf4';
+      var INK = '#17223b', MUTED = '#627089', LINE = '#e6f4f0';
       var primary = '';
       try { primary = collapse(getComputedStyle(root).getPropertyValue('--_p')); } catch (e) { primary = ''; }
-      if (!/^#[0-9a-fA-F]{3,8}$|^rgb|^hsl/.test(primary)) primary = cfg.site === 'modu' ? '#1457d9' : '#2b55ed';
+      if (!/^#[0-9a-fA-F]{3,8}$|^rgb|^hsl/.test(primary)) primary = cfg.site === 'modu' ? '#1457d9' : '#12705a';
       var F = function (w, s) { return w + ' ' + s + 'px ' + FONT_FAMILY; };
 
       var kindText = info.kind === '번호이동'
@@ -733,7 +733,7 @@
       ctx.beginPath(); ctx.arc(W - 330, PAD + HEADER_H + 20, 90, 0, Math.PI * 2); ctx.fill();
       ctx.restore();
       roundRectPath(ctx, PAD, PAD, CARD_W, H - PAD * 2, 40);
-      ctx.lineWidth = 2; ctx.strokeStyle = '#dfe5ef'; ctx.stroke();
+      ctx.lineWidth = 2; ctx.strokeStyle = '#dfefea'; ctx.stroke();
 
       ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
       // 헤더
@@ -744,7 +744,7 @@
 
       // 접수번호 상자
       roundRectPath(ctx, LX, BOX_Y, TEXT_W, BOX_H, 28);
-      ctx.fillStyle = '#f3f6fd'; ctx.fill();
+      ctx.fillStyle = '#f4fcfa'; ctx.fill();
       ctx.fillStyle = MUTED; ctx.font = F(500, 28);
       ctx.fillText('접수번호', LX + 36, BOX_Y + 40);
       ctx.fillStyle = primary; ctx.font = F(800, 72);
@@ -768,7 +768,7 @@
 
       // 안내 상자
       roundRectPath(ctx, LX, INFO_Y, TEXT_W, infoH, 26);
-      ctx.fillStyle = '#eef3ff'; ctx.fill();
+      ctx.fillStyle = '#f1fcf9'; ctx.fill();
       var by = INFO_Y + INFO_PAD;
       bullets.forEach(function (b) {
         ctx.fillStyle = primary; ctx.font = F(800, 28);
@@ -788,7 +788,7 @@
       ctx.fillStyle = MUTED; ctx.font = F(500, 27);
       contactLines.forEach(function (ln, i) { ctx.fillText(ln, LX, fy + i * 38); });
       fy += contactLines.length * 38 + 12 + 16;
-      ctx.fillStyle = '#8a96ab'; ctx.font = F(500, 22);
+      ctx.fillStyle = '#8aaba2'; ctx.font = F(500, 22);
       ctx.fillText('※ 신청하신 정보가 그대로 적혀 있으니 보관에 주의해 주세요.', LX, fy);
 
       return new Promise(function (resolve) {

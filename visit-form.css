@@ -1,32 +1,32 @@
 /* 센터 방문 예약 신청 폼 — 공용 스타일 (접두사 .vf-)
    브랜드 색은 변수로 바꾼다. 페이지의 :root 또는 dialog 에 아래 변수를 덮어쓰면 된다.
-     --vf-primary  (기본 #2b55ed, data-site="modu" 일 때 #1457d9)   --vf-ink #17223b   --vf-muted #627089
-     --vf-line #dfe5ef   --vf-kakao #fee500   --vf-soft #f3f6fd
+     --vf-primary  (기본 #12705a, data-site="modu" 일 때 #12705a)   --vf-ink #17223b   --vf-muted #627089
+     --vf-line #dfefea   --vf-kakao #fee500   --vf-soft #f4fcfa
    변수를 지정하지 않으면 위 기본값을 쓴다.
 
    워드프레스 테마는 input·label·a 에 전역 스타일(배경·테두리·여백)을 입힌다. 그걸 이기려고
    모든 규칙을 .vf-dialog 아래에 두고, 입력칸(.vf-control)의 모양만 !important 로 고정했다. */
 
 .vf-dialog.vf-dialog{
-  --_p:var(--vf-primary,#2b55ed);
+  --_p:var(--vf-primary,#12705a);
   --_ink:var(--vf-ink,#17223b);
   --_muted:var(--vf-muted,#627089);
-  --_line:var(--vf-line,#dfe5ef);
+  --_line:var(--vf-line,#dfefea);
   --_kakao:var(--vf-kakao,#fee500);
-  --_soft:var(--vf-soft,#f3f6fd);
+  --_soft:var(--vf-soft,#f4fcfa);
   --_err:#c62828;
   border:0;border-radius:20px;padding:0;
   width:min(560px,calc(100% - 24px));max-width:none;
   max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);
   overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;
-  color:var(--_ink);background:#fff;box-shadow:0 30px 80px #17223b33;
+  color:var(--_ink);background:#fff;box-shadow:0 30px 80px #134b3f33;
   font-family:'Noto Sans KR',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
   font-size:15px;line-height:1.6;letter-spacing:0;word-break:keep-all;
 }
-.vf-dialog.vf-dialog[data-site="modu"]{--_p:var(--vf-primary,#1457d9)}
+.vf-dialog.vf-dialog[data-site="modu"]{--_p:var(--vf-primary,#12705a)}
 /* 워드프레스 페이지의 .modu-cf{width:auto!important;margin-left/right:0!important} 가 dialog 에도 걸리므로 폭과 가운데 정렬을 되찾는다 */
 dialog.vf-dialog.vf-dialog{width:min(560px,calc(100% - 24px))!important;max-width:none!important;margin-left:auto!important;margin-right:auto!important}
-.vf-dialog::backdrop{background:#17223b8c}
+.vf-dialog::backdrop{background:#134b3f8c}
 .vf-dialog *,.vf-dialog *::before,.vf-dialog *::after{box-sizing:border-box}
 .vf-dialog [hidden]{display:none!important}
 html.vf-lock{overflow:hidden}
@@ -59,7 +59,7 @@ html.vf-lock{overflow:hidden}
 .vf-dialog.vf-dialog select.vf-control{padding-right:38px!important;background-image:linear-gradient(45deg,transparent 50%,#627089 50%),linear-gradient(135deg,#627089 50%,transparent 50%)!important;background-position:calc(100% - 20px) 21px,calc(100% - 15px) 21px!important;background-size:5px 5px,5px 5px!important;background-repeat:no-repeat!important}
 .vf-dialog.vf-dialog select.vf-control:disabled{background-color:var(--_soft)!important;color:var(--_muted)!important}
 .vf-dialog.vf-dialog textarea.vf-control{height:auto!important;min-height:88px!important;padding:12px 14px!important;resize:vertical}
-.vf-dialog.vf-dialog .vf-control::placeholder{color:#9aa6bb;opacity:1}
+.vf-dialog.vf-dialog .vf-control::placeholder{color:#9abbb2;opacity:1}
 .vf-dialog.vf-dialog #vf-plan-custom{margin-top:8px!important}
 .vf-dialog.vf-dialog .vf-control:focus-visible{outline:2px solid var(--_p)!important;outline-offset:1px!important;border-color:var(--_p)!important}
 .vf-dialog.vf-dialog .vf-control[aria-invalid="true"]{border-color:var(--_err)!important}

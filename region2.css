@@ -7,7 +7,7 @@
 /* 핵심 요약 상자 + 3갈래 */
 .region-key-wrap{padding-top:28px;padding-bottom:8px}
 .region-key{padding:24px 26px}
-.region-key-label{display:inline-block;margin:0 0 10px;font-size:13px;font-weight:800;color:var(--blue);background:#edf2ff;border-radius:5px;padding:3px 9px}
+.region-key-label{display:inline-block;margin:0 0 10px;font-size:13px;font-weight:800;color:var(--blue);background:#f1fbf8;border-radius:5px;padding:3px 9px}
 .region-branch{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .region-branch li{margin:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column}
 .region-branch li:before{content:none}
@@ -18,7 +18,7 @@
 
 /* 의도 모듈 */
 .region-intent p{margin:0 0 12px;font-size:16px;line-height:1.85;color:var(--ink)}
-.region-intent-box{margin:0 0 14px;padding:18px 20px;border-radius:14px;border:1px solid #dbe3f5;background:var(--light)}
+.region-intent-box{margin:0 0 14px;padding:18px 20px;border-radius:14px;border:1px solid #dbf5ee;background:var(--light)}
 .region-intent-box p{margin:0}
 .region-intent-box.warn{background:#fff7ed;border-color:#fcd9b6}
 .region-intent-steps{margin:8px 0 12px;padding-left:22px}
