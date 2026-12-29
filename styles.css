@@ -42,3 +42,11 @@ html body button.outline-button{background:#fff}
 html body .button{background:#17223b;border-color:#17223b;color:#fff}
 html body .button:hover{background:#2b3a5c}
 .brand-icon{font-size:0;border-radius:50%;background:#8fe3cd url(/favicon.svg) center/74% no-repeat}
+/* 2026-12-29 더 귀엽게(대표) — 주요 버튼은 분홍 말랑 버튼 */
+html body .button:not(.kakao):not(.ghost-white){background:#ff9fb5;border-color:#ff9fb5;color:#17223b;border-radius:20px;box-shadow:0 5px 0 #e2758f}
+html body .button:not(.kakao):not(.ghost-white):hover{background:#ffb0c2;transform:none}
+html body .button:not(.kakao):not(.ghost-white):active{transform:translateY(4px);box-shadow:0 1px 0 #e2758f}
+html body .button.small:not(.kakao){border-radius:18px;box-shadow:0 4px 0 #e2758f}
+html body .cta-panel .button:not(.kakao):not(.ghost-white){box-shadow:0 5px 0 #0002}
+html body :is(.outline-button,.menu-toggle,.bar-item){border-radius:18px}
+html body .brand-icon{width:42px;height:42px;background:#c3f2e5 url(/favicon.svg) center/100% no-repeat}
